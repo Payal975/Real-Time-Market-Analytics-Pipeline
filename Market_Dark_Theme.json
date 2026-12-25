@@ -1,0 +1,53 @@
+{
+  "name": "Dark Financial Analytics Theme",
+  "dataColors": [
+    "#00E676",
+    "#FF3D57",
+    "#448AFF",
+    "#FFB300",
+    "#00BFA5",
+    "#7C4DFF",
+    "#FF6D00",
+    "#18FFFF"
+  ],
+  "background": "#12161F",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#00E676",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#1B202C" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#2A3142" } },
+            "radius": 8
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": { "solid": { "color": "#E2E8F0" } },
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 11
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#12161F" } },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}
